@@ -1,0 +1,23 @@
+# Node.js (backend)
+node_modules/
+.env
+dist/
+build/
+npm-debug.log
+
+# Flutter (frontend)
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# macOS / Linux / Windows
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.iml
